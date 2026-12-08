@@ -1,6 +1,7 @@
 ---
-title: Welcome to Quartz
+title: Code Archive
 ---
+# Code Archive
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+A personal knowledge base documenting programming,
+computer science, software development, and engineering.
